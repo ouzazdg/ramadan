@@ -1,0 +1,100 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.flex{
+  display: flex;
+  background-color: black;
+  color: white;
+  justify-content: space-around;
+  height: 10vh;
+  align-items: center;
+  
+}
+a{
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  
+}
+.mitmachen{
+  padding: 15px 50px;
+  background-color: rgb(231, 180, 13);
+  border: none;
+  border-radius: 7px;
+}
+.home{
+  display: flex;
+  justify-content: space-evenly;
+  gap: 40px;
+}
+.hintergrund{
+  background-color: #0b1d26;
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+.Mubarak{
+  color: white;
+  display:flex;
+  gap: 20px;
+  flex-direction: column;
+}
+.h1{
+  
+  font-size: 40px;
+}
+.p{
+  font-size: 20px;
+}
+.img{
+  border: none;
+  border-radius: 10px;
+  width: 100%;
+}
+.starten{
+  color: #0b1d26;
+  background-color:  rgb(231, 180, 13);
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+}
+.mehr{
+  border: 2px solid black;
+  padding: 12px 20px;
+  border-radius: 10px;
+  border-color:rgb(231, 180, 13) ;
+  background-color: #0b1d26;
+  color:rgb(231, 180, 13) ;
+}
+@media screen and (max-width:575.98px ) and (min-width:1px ) {
+  body{
+    background-color: #2f00ff;
+  }
+  .hintergrund{
+    flex-wrap: wrap;
+  }
+  section{
+    padding:20px ;
+  }
+  nav{
+    flex-wrap: wrap;
+  }
+}
+
+
+@keyframes bgChange {
+  0%   { background-color: #00eeff; color:  #0088ff; }
+  50%  { background-color: #0088ff; color:  #00ff77  ; }
+  100% { background-color:  #00ff77; color:  #00eeff; }
+}
+
+div{
+  margin: 0;
+  animation: bgChange 6s infinite;
+}
+
+
